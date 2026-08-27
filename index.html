@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>artem/yana — private repository ❤️</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--panel2:#0f141a;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--green:#3fb950;--blue:#58a6ff;--pink:#ff7bcb;--red:#f85149;--gold:#e3b341}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.muted{color:var(--muted)}.blue{color:var(--blue)}.green{color:var(--green)}.pink{color:var(--pink)}.gold{color:var(--gold)}
+#cover{position:fixed;inset:0;background:#010409;z-index:100;display:grid;place-items:center;padding:20px;transition:opacity 1s,visibility 1s}.coverbox{width:min(570px,100%)}.term{background:#010409;border:1px solid var(--line);border-radius:9px;padding:16px;color:#c9d1d9;white-space:pre-wrap;box-shadow:0 15px 50px #0007}.cursor{display:inline-block;width:8px;height:16px;background:#c9d1d9;vertical-align:-3px;animation:blink 1s infinite}@keyframes blink{50%{opacity:0}}#enter{display:none;width:100%;margin-top:14px;padding:13px;background:var(--green);border:0;border-radius:7px;color:#fff;font-weight:700}
+.top{position:sticky;top:0;z-index:20;background:#010409ee;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.nav{max-width:1050px;margin:auto;padding:11px 16px;display:flex;gap:8px;align-items:center}.dot{width:10px;height:10px;border-radius:50%;background:var(--green)}.repo{font-weight:700}.wrap{max-width:1050px;margin:auto;padding:25px 16px 80px}.head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}.head h1{font-size:21px;margin:0}.badge{border:1px solid var(--line);border-radius:20px;padding:3px 8px;font-size:11px}.tabs{display:flex;overflow:auto;border-bottom:1px solid var(--line);margin-bottom:21px}.tab{padding:10px 14px;color:var(--muted);white-space:nowrap}.tab.active{color:var(--text);border-bottom:2px solid var(--pink)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;margin:15px 0;overflow:hidden}.bar{padding:9px 13px;border-bottom:1px solid var(--line);color:var(--muted);font:12px ui-monospace,monospace}.body{padding:17px}.hero{text-align:center;padding:28px 16px;background:linear-gradient(180deg,#171d26,#0d1117)}.heart{font-size:52px;animation:pulse 1.4s infinite}@keyframes pulse{50%{transform:scale(1.12)}}.hero h2{font-size:22px;margin:7px 0}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.file{background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:13px;cursor:pointer;transition:.2s}.file:hover{border-color:var(--blue);transform:translateY(-2px)}.file small{display:block;color:var(--muted);margin-top:3px}.hidden{display:none!important}.reveal{animation:reveal .7s ease both}@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.commit{padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}.commit:last-child{border:0}.hash{font:13px ui-monospace,monospace;color:var(--blue)}.commit:hover .hash{color:var(--pink)}.detail{display:none;margin-top:8px;padding:11px;background:var(--panel2);border-radius:7px}.commit.open .detail{display:block;animation:reveal .35s ease}
+.timeline{position:relative;margin:5px 0}.event{position:relative;padding:0 0 22px 31px}.event:before{content:"";position:absolute;left:7px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #58a6ff18}.event:not(:last-child):after{content:"";position:absolute;left:11px;top:17px;width:1px;height:calc(100% - 10px);background:var(--line)}.event.special:before{background:var(--pink);box-shadow:0 0 0 5px #ff7bcb16}.event.future:before{background:var(--gold)}.date{font:12px ui-monospace,monospace;color:var(--muted)}.title{font-weight:700;font-size:16px}
+.progress{height:5px;background:#21262d;border-radius:99px;overflow:hidden;margin:13px 0}.progress i{display:block;width:0;height:100%;background:var(--green);transition:2s}
+button.action{width:100%;margin-top:14px;padding:13px 15px;background:#238636;color:#fff;border:1px solid #fff2;border-radius:7px;cursor:pointer;font-weight:700}.glow{box-shadow:0 0 0 1px #ff7bcb44,0 0 40px #ff7bcb12}
+.distance{font-size:29px;font-weight:800;text-align:center;margin:5px}.quote{border-left:3px solid var(--pink);padding-left:13px;color:#c9d1d9}.secret{text-align:center;padding:24px 10px}.float{position:fixed;pointer-events:none;z-index:200;font-size:22px;animation:float 2.6s ease-out forwards}@keyframes float{to{transform:translateY(-230px) rotate(30deg);opacity:0}}
+#storyText{min-height:52px}.futurebox{border:1px solid #e3b34155;background:#e3b3410b;border-radius:8px;padding:15px}.final{font-size:15px}.footer{text-align:center;margin-top:30px;font:12px ui-monospace,monospace;color:var(--muted)}
+@media(max-width:650px){.head{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.wrap{padding-top:18px}.body{padding:14px}}
+</style>
+</head>
+<body>
+
+<div id="cover"><div class="coverbox"><div class="term mono" id="boot"></div><button id="enter">open repository</button></div></div>
+
+<header class="top"><div class="nav mono"><span class="dot"></span><span>github.com</span><span class="repo">artem</span><span class="muted">/</span><span class="blue">yana</span><span class="muted">· private</span></div></header>
+
+<main class="wrap">
+<div class="head"><div><h1>artem / <span class="blue">yana</span></h1><span class="muted">A very normal repository.</span></div><div><span class="badge green">● production</span> <span class="badge">⭐ favorite</span></div></div>
+
+<div class="tabs"><div class="tab active">Code</div><div class="tab" onclick="go('commits')">Commits</div><div class="tab" onclick="go('timeline')">History</div><div class="tab" onclick="go('readme')">README</div></div>
+
+<section class="card hero">
+<div class="body">
+<div class="mono muted">main · latest commit · 27.08.2026</div>
+<div class="heart">❤️</div>
+<h2>Nothing suspicious here.</h2>
+<p class="muted">Just a tiny repository belonging to a programmer.</p>
+<div class="progress"><i id="progress"></i></div>
+<button class="action" id="inspect">Inspect repository</button>
+</div></section>
+
+<section class="card" id="files">
+<div class="bar">Files</div><div class="body">
+<div class="grid">
+<div class="file" onclick="file('README.md')">📄 <b>README.md</b><small>documentation</small></div>
+<div class="file" onclick="file('config.json')">⚙️ <b>config.json</b><small>project configuration</small></div>
+<div class="file" onclick="file('memories/')">📁 <b>memories/</b><small>7 hidden files</small></div>
+<div class="file" onclick="file('birthday_release.md')">🎂 <b>birthday_release.md</b><small>scheduled release</small></div>
+</div><div id="output" class="term mono hidden" style="margin-top:12px"></div>
+</div></section>
+
+<section class="card hidden" id="story">
+<div class="bar">⚠️ system / anomaly detected</div><div class="body">
+<h2>Ладно. Ты нашла.</h2><p id="storyText"></p>
+<div class="term mono">SYSTEM: repository contents have changed.
+SYSTEM: personal memories detected.
+SYSTEM: developer mode disabled.
+SYSTEM: loading story...</div>
+</div></section>
+
+<section class="card" id="commits">
+<div class="bar">Commits · main</div><div class="body">
+<div class="commit" onclick="toggle(this)"><span class="hash">3sep2024</span> <b>Initial commit — met someone online</b><div class="muted">03.09.2024</div><div class="detail">В интернете появился человек по имени <span class="pink">Яна</span>.<br><br>И никто из нас тогда не знал, насколько большой частью жизни друг друга мы станем.</div></div>
+<div class="commit" onclick="toggle(this)"><span class="hash">newyear25</span> <b>Spent New Year together</b><div class="muted">01.01.2025</div><div class="detail">Новый 2025 год встретили онлайн. Вместе.<br><br>Первый легендарный Новый год этого проекта. ✨</div></div>
+<div class="commit" onclick="toggle(this)"><span class="hash">flame</span> <b>Added TikTok streak 🔥</b><div class="muted">13.03.2025*</div><div class="detail">Появился тот самый огонёк.<br>Он дожил до сегодняшнего дня и пережил всё.<br><br><span class="gold">533 дня.</span></div></div>
+<div class="commit" onclick="toggle(this)"><span class="hash">newyear26</span> <b>New Year 2026 — legendary edition</b><div class="muted">01.01.2026</div><div class="detail">Второй Новый год подряд — снова вместе онлайн.<br><br>К этому моменту вы уже были гораздо ближе, чем просто друзья.</div></div>
+<div class="commit" onclick="toggle(this)"><span class="hash">22feb26</span> <b>Relationship deployed ❤️</b><div class="muted">22.02.2026</div><div class="detail">Артём решается предложить Яне «вступить в Опель».<br><br>Яна согласилась.<br><br><b>friendship → relationship</b><br>Status: production.</div></div>
+<div class="commit" onclick="toggle(this)"><span class="hash">31jul26</span> <b>First real-world connection</b><div class="muted">31.07.2026</div><div class="detail">После почти двух лет общения через экран — Краснодар.<br><br>~2500 км.<br>Два человека.<br>Один невероятный день.<br><br>И наконец доказательство: вы настоящие. Не нейросети. Не маньяки. Просто вы. ❤️</div></div>
+<div class="commit" onclick="toggle(this)"><span class="hash">04aug26</span> <b>Summer expansion — Anapa</b><div class="muted">04.08.2026</div><div class="detail">Артём снова едет — теперь в Анапу.<br><br>Витязево. Анапа. Пять дней счастья — до 09.08.2026.<br><br>Лучшее лето.</div></div>
+<div class="commit" onclick="toggle(this)"><span class="hash">22aug26</span> <b>Six months in production ❤️</b><div class="muted">22.08.2026</div><div class="detail">Полгода отношений.<br>Ссорились. Мирились. Было тяжело. Но друг от друга не отошли.<br><br><b>6 months. Still here.</b></div></div>
+</div></section>
+
+<section class="card" id="timeline">
+<div class="bar">timeline.json · decoded</div><div class="body">
+<h2>🕰️ Наша история</h2>
+<div class="timeline">
+<div class="event"><div class="date">03.09.2024</div><div class="title">Начало</div><div>Мы познакомились в интернете.</div></div>
+<div class="event"><div class="date">01.01.2025</div><div class="title">Первый легендарный Новый год</div><div>Встретили 2025-й вместе онлайн.</div></div>
+<div class="event"><div class="date">13.03.2025*</div><div class="title">🔥 Огонёк</div><div>Началась история той самой мохнатки:)</div></div>
+<div class="event"><div class="date">Октябрь 2025</div><div class="title">Первый visual update</div><div>Впервые увидели, как выглядим в жизни.</div></div>
+<div class="event"><div class="date">01.01.2026</div><div class="title">Второй легендарный Новый год</div><div>Снова вместе. Уже с чем-то гораздо большим между нами.</div></div>
+<div class="event"><div class="date">Январь 2026</div><div class="title">Friendship.exe stopped responding</div><div>Стало понятно: это больше, чем дружба.</div></div>
+<div class="event special"><div class="date">22.02.2026</div><div class="title">❤️ Мы стали нами</div><div>Начать опель в красивую дату ✅</div></div>
+<div class="event special"><div class="date">31.07.2026</div><div class="title">📍 Краснодар</div><div>Первая встреча вживую после почти двух лет онлайн общения.</div></div>
+<div class="event special"><div class="date">04–09.08.2026</div><div class="title">🌊 Анапа · Витязево</div><div>Пять дней, которые хочется сохранить навсегда.</div></div>
+<div class="event special"><div class="date">22.08.2026</div><div class="title">6 месяцев ❤️</div><div>Полгода. И всё ещё вместе.</div></div>
+<div class="event future"><div class="date">03.09.2026</div><div class="title">🎉 2 года общения</div><div>Через неделю. Два года с первого сообщения.</div></div>
+<div class="event future"><div class="date">??.??.????</div><div class="title">📍 Киров</div><div>Следующая большая версия проекта.</div></div>
+</div>
+<p class="muted">А про бублика кто-то вспомнил? Сколько ему лет 🤔</p>
+</div></section>
+
+<section class="card">
+<div class="bar">network.json</div><div class="body">
+<h2>🌍 Connection</h2>
+<div class="distance">~2500–3000 км</div>
+<p style="text-align:center" class="muted">расстояние между двумя людьми, которые всё равно нашли друг друга</p>
+<div class="term mono">connection.status = "strong"
+distance.status = "irrelevant"
+meeting.status = "SUCCESS"
+love.status = "∞"</div>
+</div></section>
+
+<section class="card" id="readme">
+<div class="bar">README.md · private</div><div class="body">
+<h2>🔐 Private Repository</h2>
+<p>Есть вещи, которые невозможно нормально описать кодом.</p>
+<p>Но я попробую.</p>
+<p>Яна, за всё это время ты стала для меня намного большим, чем просто человек из интернета.</p>
+<p>Мы прошли через расстояние, ссоры, плохие дни, ожидание и моменты, когда казалось, что всё слишком сложно.</p>
+<p>Но мы всё равно оставались друг у друга.</p>
+<p>А потом случилось то, чего мы так долго ждали: мы наконец увидели друг друга вживую.</p>
+<p class="quote">31 июля в Краснодаре я впервые понял это не через экран: <b>вот она. Настоящая. Моя Яна.</b></p>
+<p>А потом были ещё Анапа, Витязево, пять невероятных дней и самое лучшее лето.</p>
+<p>И теперь у нас есть следующая цель.</p>
+<div class="futurebox"><b>📍 Kirov — next major release</b><br><br>Ты поступила в Кировский медицинский университет.<br>А я попробую поступить в ВятГУ.<br><br>Может быть, однажды расстояние между нами наконец станет не ~3000 км, а несколько шагов:)<br><br><b>Я очень хочу, чтобы эта версия стала реальностью.</b></div>
+</div></section>
+
+<section class="card">
+<div class="bar">birthday_release.md · scheduled</div><div class="body">
+<h2>🎂 Upcoming release</h2>
+<div class="term mono">release: v28.08.2026
+codename: "Yana Birthday"
+
+scheduled: tomorrow
+status: READY
+
+special_note:
+"this release is dedicated to the most important person
+in the repository."</div>
+</div></section>
+
+<section class="card">
+<div class="bar">terminal · final commit</div><div class="body">
+<div class="term mono" id="terminal">$ git push --force origin love
+
+Enumerating objects...
+Counting objects...
+Compressing objects...
+Writing objects...
+100%
+
+remote: Everything is up to date.</div>
+<button class="action" id="finalBtn">git push --force love ❤️</button>
+<div id="final" class="hidden secret">
+<div class="heart">❤️</div>
+<h2>Deployment successful.</h2>
+<p>27.08.2026 — repository status:</p>
+<div class="term mono">relationship: 6 months
+communication: 1 year, 11 months, 25 days
+distance: ~3000 km
+meetings: 2
+legendary summers: 1
+legendary new years: 2
+love: ∞</div>
+<p style="margin-top:22px">🎊🎊🎊</p>
+<p class="gold"><b>С днём рождения тюленьчик! 🥳❤️</b></p>
+<p>(Похоже на очень необычное поздравление зайка)</p>
+<p>Спасибо тебе за эти почти два года.</p>
+<p>За наши разговоры, наши приколы, наши ссоры и примирения, за Краснодар, Анапу, Витязево и вообще за всё, что мы успели прожить вместе.</p>
+<p>Я очень хочу, чтобы однажды мы открыли следующую версию нашей истории уже в Кирове.</p>
+<p class="pink" style="font-size:20px"><b>А пока — просто знай, что я тебя очень люблю. ❤️</b></p>
+<p class="muted mono">next commit: 03.09.2026 — 2 years of us knowing each other.</p>
+</div>
+</div></section>
+
+<div class="footer">artem/yana · private repository · built with love · 2026</div>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const lines=["$ whoami","artem","","$ cd ~/projects/us","$ npm install love","added 1 package","","$ npm test","✓ memories","✓ laughter","✓ hugs","✓ love","","WARNING: this repository may contain personal feelings.","","$ git status","On branch us","Your branch is up to date.","","<repository is ready>"];
+let n=0;function boot(){if(n<lines.length){$('boot').textContent+=lines[n++]+"\\n";setTimeout(boot,70)}else $('enter').style.display='block'}boot();
+$('enter').onclick=()=>{$('cover').style.opacity='0';$('cover').style.visibility='hidden';setTimeout(()=>{$('progress').style.width='100%'},350)};
+$('inspect').onclick=()=>{let s=$('story');s.classList.remove('hidden');s.classList.add('reveal','glow');$('inspect').textContent='Repository inspected ✓';$('inspect').disabled=true;type();s.scrollIntoView({behavior:'smooth',block:'center'})};
+function type(){let t="Ладно. Ты нашла то, что я пытался спрятать. Это не просто репозиторий. Листай вниз:)";let i=0;let e=$('storyText');let x=setInterval(()=>{e.textContent+=t[i++];if(i>=t.length)clearInterval(x)},35)}
+function toggle(e){e.classList.toggle('open')}
+function go(id){$(id).scrollIntoView({behavior:'smooth'})}
+function file(name){let o=$('output');o.classList.remove('hidden');let d={
+"README.md":"# README.md\\n\\nA normal project.\\n\\nProbably.\\n\\nHint: inspect the repository.",
+"config.json":'{\\n  "owner": "Артём",\\n  "favoritePerson": "Яна",\\n  "status": "production",\\n  "love": "infinite"\\n}',
+"memories/":"memories/\\n├── 03-09-2024.md\\n├── new-year-2025.md\\n├── 22-02-2026.md\\n├── 31-07-2026.md\\n├── 04-09-08-2026.md\\n└── 22-08-2026.md\\n\\nAccess: decoded in History.",
+"birthday_release.md":"release = 28.08.2026\\ncodename = Yana Birthday\\nstatus = READY\\n\\nTomorrow is not just another day."
+};o.textContent=d[name]}
+$('finalBtn').onclick=()=>{let b=$('finalBtn');b.style.display='none';$('terminal').textContent="$ git push --force origin love\\n\\nEnumerating objects...\\nCounting objects...\\nCompressing objects...\\nWriting objects...\\n100%\\n\\nremote: ❤️ Everything is up to date.\\nremote: except one thing.\\nremote: My love for you keeps increasing.\\n\\n$ _";$('final').classList.remove('hidden');$('final').classList.add('reveal');for(let i=0;i<40;i++){let s=document.createElement('span');s.className='float';s.textContent=['❤️','💗','💕','✨','🎉'][Math.floor(Math.random()*5)];s.style.left=Math.random()*100+'vw';s.style.top=(55+Math.random()*35)+'vh';s.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3100)}};
+</script>
+</body>
+</html>
